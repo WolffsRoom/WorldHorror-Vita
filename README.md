@@ -3,7 +3,7 @@
 
 [**Wolff's Store**](https://wolffsroom.github.io/WolffsRoomSite/) · [**Releases**](https://github.com/WolffsRoom/WorldHorror-Vita/releases) · [**Report a bug**](https://github.com/WolffsRoom/WorldHorror-Vita/issues) · [**Original game on Steam**](https://store.steampowered.com/app/913740/WORLD_OF_HORROR/)
 
-# WORLD OF HORROR Vita
+# WORLD OF HORROR ON VITA
 *The Old Gods are reawakening. Now, on PlayStation Vita.* <br>
 *An unofficial native PlayStation Vita port by **Wolff's Room**.*
 
