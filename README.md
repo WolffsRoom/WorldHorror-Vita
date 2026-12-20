@@ -13,9 +13,8 @@
 <a href="https://github.com/WolffsRoom/WorldHorror-Vita/releases/latest"><img src="https://img.shields.io/github/v/release/WolffsRoom/WorldHorror-Vita?style=for-the-badge&color=brightgreen&logo=github" alt="Latest public release"></a>
 <a href="https://github.com/WolffsRoom/WorldHorror-Vita/releases"><img src="https://img.shields.io/github/downloads/WolffsRoom/WorldHorror-Vita/total?style=for-the-badge&color=blue&logo=github" alt="Downloads"></a>
 <br>
-<img src="https://img.shields.io/badge/BETA-v0.11--test-ffc107?style=for-the-badge" alt="Beta v0.11-test">
-<img src="https://img.shields.io/badge/PLATFORM-PS%20VITA-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="Platform: PS Vita">
-<img src="https://img.shields.io/badge/RUNTIME-BUTTERSCOTCH%20%2B%20VITAGL-222222?style=for-the-badge" alt="Runtime: Butterscotch + VitaGL">
+<a href="https://manuals.playstation.net/document/pb/psvita/index.html"><img src="https://img.shields.io/badge/PLATFORM-PS%20VITA-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="Platform: PS Vita"></a>
+<img src="https://img.shields.io/badge/STATE-PLAYABLE-brightgreen?style=for-the-badge" alt="State: Playable">
 <br>
 </div>
 </div>
@@ -128,10 +127,10 @@ Press **SELECT** at any time to cycle through four display presets (persisted to
 ## Installation
 
 > [!IMPORTANT]
-> Commercial game data is **not** distributed in this repository. You must provide your own legally owned copy of **WORLD OF HORROR** to build the `.pak` data archives.
+> This port requires the game's data files (`woh_data.pak` and `woh_tex.pak`), which are **not** distributed in GitHub Releases and are available exclusively through [**Wolff's Store**](https://wolffsroom.github.io/WolffsRoomSite/).
 
 1. Download the latest VPK from [GitHub Releases](https://github.com/WolffsRoom/WorldHorror-Vita/releases) and install it via **VitaShell**.
-2. Copy the two generated data archives to `ux0:data/woh/`:
+2. Obtain the required data files exclusively through [**Wolff's Store**](https://wolffsroom.github.io/WolffsRoomSite/) and place them in `ux0:data/woh/`:
    - `ux0:data/woh/woh_data.pak`
    - `ux0:data/woh/woh_tex.pak`
 3. Launch **WORLD OF HORROR** from the LiveArea.
