@@ -12,7 +12,6 @@
 
 <a href="https://github.com/WolffsRoom/WorldHorror-Vita/releases/latest"><img src="https://img.shields.io/github/v/release/WolffsRoom/WorldHorror-Vita?style=for-the-badge&color=brightgreen&logo=github" alt="Latest public release"></a>
 <a href="https://github.com/WolffsRoom/WorldHorror-Vita/releases"><img src="https://img.shields.io/github/downloads/WolffsRoom/WorldHorror-Vita/total?style=for-the-badge&color=blue&logo=github" alt="Downloads"></a>
-<br>
 <a href="https://manuals.playstation.net/document/pb/psvita/index.html"><img src="https://img.shields.io/badge/PLATFORM-PS%20VITA-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="Platform: PS Vita"></a>
 <img src="https://img.shields.io/badge/STATE-PLAYABLE-brightgreen?style=for-the-badge" alt="State: Playable">
 <br>
@@ -23,26 +22,18 @@
 
 ## Contents
 
-[About](#about-the-project) · [Status](#current-status) · [Screenshots](#screenshots) · [Controls](#controls) · [Vita Features and Options](#vita-features-and-options) · [Technical Adaptations](#port-specific-adaptations) · [Installation](#installation) · [Tools and Workflow](#tools-and-development-workflow) · [Structure](#folder-structure) · [Credits](#credits) · [AI Notice](#ai-notice) · [Disclaimer](#disclaimer)
+<div align="center">
+
+[About](#about-the-project) · [Screenshots](#screenshots) · [Controls](#controls) · [Vita Features and Options](#vita-features-and-options) · [Technical Adaptations](#port-specific-adaptations) · [Installation](#installation) · [Tools and Workflow](#tools-and-development-workflow) <br>
+[Structure](#folder-structure) · [Credits](#credits) · [AI Notice](#ai-notice) · [Disclaimer](#disclaimer)
+
+</div>
 
 ## About the project
 
 **WORLD OF HORROR Vita** is an unofficial native PlayStation Vita port of the 1-bit cosmic horror RPG **WORLD OF HORROR**.
 
 Instead of emulating or streaming another platform, the port runs the original GameMaker Studio 2 (WAD 17) bytecode natively on PlayStation Vita hardware through **Butterscotch**, **VitaGL**, and **OpenAL**. The goal is to preserve the game's stark 1-bit and 2-bit pixel art, all 74 color palettes, chiptune soundtrack, turn-based combat, and eldritch investigations while adapting its rendering, controls, memory footprint, and readability to the Vita's 5-inch `960 × 544` display.
-
-## Current status
-
-| Item | Status |
-| --- | --- |
-| Build | `v0.11-test` — Beta test build playable on physical PS Vita hardware, with ongoing testing and optimization |
-| Title ID | `WOHVITA01` |
-| Resolution | `960 × 544` native output (from the `670 × 370` game canvas with 4 selectable screen sizing modes) |
-| Clock profile | `444 / 222 / 222 / 166 MHz` |
-| Glyphs and saves | Native PlayStation glyphs (`OS_PS4` mode) with local saves in `ux0:data/woh/save/` |
-| Languages | All original languages plus integrated **Brazilian Portuguese (`PORTUGUÊS (BR)`)** option |
-
-Full multi-mystery runs, all endings, and further `main_room` draw optimizations remain under active hardware testing.
 
 ## Screenshots
 
@@ -77,9 +68,9 @@ Full multi-mystery runs, all endings, and further `main_room` draw optimizations
 | Input | Action |
 | --- | --- |
 | **Left Stick / D-Pad** | Move the cursor and navigate menus / UI anchors |
-| **Cross (`✕`)** | Confirm, click, and interact |
-| **Circle (`○`)** | Cancel / go back |
-| **Square (`□`) / Triangle (`△`)** | Context-sensitive UI and combat shortcuts |
+| **Cross** | Confirm, click, and interact |
+| **Circle** | Cancel / go back |
+| **Square / Triangle** | Context-sensitive UI and combat shortcuts |
 | **L / R Triggers** | Switch tabs and context-sensitive navigation |
 | **START** | Open in-game manual (hold to abandon the current run) |
 | **SELECT** | Cycle between the 4 screen sizing modes (CRT bezel, Far, Near, Fullscreen Zoom) |
