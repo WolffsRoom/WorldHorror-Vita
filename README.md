@@ -10,8 +10,6 @@
 *SOMETHING TRULY EVIL KNOWS WHERE YOU LIVE* <br>
 *An unofficial native PlayStation Vita port by **Wolff's Room**.*
 
-**v0.11 — Public Beta** · [Quick overview (Lite)](README-lite.md)
-
 <a href="https://github.com/WolffsRoom/WorldHorror-Vita/releases/latest"><img src="https://img.shields.io/github/v/release/WolffsRoom/WorldHorror-Vita?style=for-the-badge&color=brightgreen&logo=github" alt="Latest public release"></a>
 <a href="https://github.com/WolffsRoom/WorldHorror-Vita/releases"><img src="https://img.shields.io/github/downloads/WolffsRoom/WorldHorror-Vita/total?style=for-the-badge&color=blue&logo=github" alt="Downloads"></a>
 <a href="https://manuals.playstation.net/document/pb/psvita/index.html"><img src="https://img.shields.io/badge/PLATFORM-PS%20VITA-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="Platform: PS Vita"></a>
