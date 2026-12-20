@@ -3,14 +3,14 @@
 
 [**Wolff's Store**](https://wolffsroom.github.io/WolffsRoomSite/) · [**Releases**](https://github.com/WolffsRoom/WorldHorror-Vita/releases) · [**Report a bug**](https://github.com/WolffsRoom/WorldHorror-Vita/issues) · [**Original game on Steam**](https://store.steampowered.com/app/913740/WORLD_OF_HORROR/)
 
-# WORLD OF HORROR ON VITA
+# WORLD OF HORROR Vita
 *The Old Gods are reawakening. Now, on PlayStation Vita.* <br>
 *An unofficial native PlayStation Vita port by **Wolff's Room**.*
 
 <a href="https://github.com/WolffsRoom/WorldHorror-Vita/releases/latest"><img src="https://img.shields.io/github/v/release/WolffsRoom/WorldHorror-Vita?style=for-the-badge&color=brightgreen&logo=github" alt="Latest public release"></a>
 <a href="https://github.com/WolffsRoom/WorldHorror-Vita/releases"><img src="https://img.shields.io/github/downloads/WolffsRoom/WorldHorror-Vita/total?style=for-the-badge&color=blue&logo=github" alt="Downloads"></a>
 <br>
-<img src="https://img.shields.io/badge/BUILD-v0.10--test-ffc107?style=for-the-badge" alt="Build v0.10-test">
+<img src="https://img.shields.io/badge/BETA-v0.11--test-ffc107?style=for-the-badge" alt="Beta v0.11-test">
 <img src="https://img.shields.io/badge/PLATFORM-PS%20VITA-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="Platform: PS Vita">
 <img src="https://img.shields.io/badge/RUNTIME-BUTTERSCOTCH%20%2B%20VITAGL-222222?style=for-the-badge" alt="Runtime: Butterscotch + VitaGL">
 <br>
@@ -20,7 +20,7 @@
 
 ## Contents
 
-[About](#about-the-project) · [Status](#current-status) · [Screenshots](#screenshots) · [Controls](#controls) · [Vita Features & Options](#vita-features-and-options) · [Technical Adaptations](#port-specific-adaptations) · [Installation](#installation) · [Tools & Workflow](#tools-and-development-workflow) · [Structure](#folder-structure) · [Credits](#credits) · [AI Notice](#ai-notice) · [Disclaimer](#disclaimer)
+[About](#about-the-project) · [Status](#current-status) · [Screenshots](#screenshots) · [Controls](#controls) · [Vita Features and Options](#vita-features-and-options) · [Technical Adaptations](#port-specific-adaptations) · [Installation](#installation) · [Tools and Workflow](#tools-and-development-workflow) · [Structure](#folder-structure) · [Credits](#credits) · [AI Notice](#ai-notice) · [Disclaimer](#disclaimer)
 
 ## About the project
 
@@ -32,12 +32,12 @@ Instead of emulating or streaming another platform, the port runs the original G
 
 | Item | Status |
 | --- | --- |
-| Build | `v0.10-test` — playable on physical PS Vita hardware, active testing and optimization in progress |
+| Build | `v0.11-test` — Beta test build playable on physical PS Vita hardware, with ongoing testing and optimization |
 | Title ID | `WOHVITA01` |
 | Resolution | `960 × 544` native output (from the `670 × 370` game canvas with 4 selectable screen sizing modes) |
 | Clock profile | `444 / 222 / 222 / 166 MHz` |
-| Glyphs & saves | Native PlayStation glyphs (`OS_PS4` mode) with local saves in `ux0:data/woh/save/` |
-| Languages | All original languages + integrated **Brazilian Portuguese (`PORTUGUÊS (BR)`)** option |
+| Glyphs and saves | Native PlayStation glyphs (`OS_PS4` mode) with local saves in `ux0:data/woh/save/` |
+| Languages | All original languages plus integrated **Brazilian Portuguese (`PORTUGUÊS (BR)`)** option |
 
 Full multi-mystery runs, all endings, and further `main_room` draw optimizations remain under active hardware testing.
 
@@ -51,7 +51,7 @@ Full multi-mystery runs, all endings, and further `main_room` draw optimizations
   </tr>
   <tr>
     <td align="center"><a href="assets/Prints/Selecionar%20Misterio.png"><img src="assets/Prints/Selecionar%20Misterio.png" alt="Mystery selection board" width="300"></a><br><sub>Mystery selection</sub></td>
-    <td align="center"><a href="assets/Prints/Horror.png"><img src="assets/Prints/Horror.png" alt="Investigation and horror event" width="300"></a><br><sub>Investigation & events</sub></td>
+    <td align="center"><a href="assets/Prints/Horror.png"><img src="assets/Prints/Horror.png" alt="Investigation and horror event" width="300"></a><br><sub>Investigation and events</sub></td>
     <td align="center"><a href="assets/Prints/Fight.png"><img src="assets/Prints/Fight.png" alt="Turn-based combat encounter" width="300"></a><br><sub>Combat</sub></td>
   </tr>
   <tr>
@@ -65,18 +65,24 @@ Full multi-mystery runs, all endings, and further `main_room` draw optimizations
 
 ## Controls
 
+<div align="center">
+  <a href="assets/controls.png"><img src="assets/controls.png" alt="PS Vita in-game control layout" width="900"></a>
+</div>
+
+<br>
+
 | Input | Action |
 | --- | --- |
 | **Left Stick / D-Pad** | Move the cursor and navigate menus / UI anchors |
 | **Cross (`✕`)** | Confirm, click, and interact |
 | **Circle (`○`)** | Cancel / go back |
 | **Square (`□`) / Triangle (`△`)** | Context-sensitive UI and combat shortcuts |
-| **L / R Triggers** | Context-sensitive navigation and panel switching |
+| **L / R Triggers** | Switch tabs and context-sensitive navigation |
 | **START** | Open in-game manual (hold to abandon the current run) |
 | **SELECT** | Cycle between the 4 screen sizing modes (CRT bezel, Far, Near, Fullscreen Zoom) |
 | **Right Stick** *(Lupa ON)* | **Up / Down**: smooth Zoom In / Zoom Out (up to 2.4×) · **Left / Right**: pan camera horizontally |
-| **Right Stick** *(Lupa OFF)* | Secondary cursor movement (original console behavior) |
-| **Front Touchscreen** | Direct cursor positioning + tap-to-click. Tapping the sticky note on the left CRT bezel also cycles display modes |
+| **Right Stick** *(Lupa OFF)* | Secondary precision cursor movement (original console behavior) |
+| **Front Touchscreen** | Direct cursor positioning and tap-to-click. Tapping the sticky note on the left CRT bezel also cycles display modes |
 
 ## Vita features and options
 
@@ -87,7 +93,7 @@ A Vita-specific settings panel is integrated directly into the game's native **O
 | Option | Behavior |
 | --- | --- |
 | **Cursor Speed** (`5–35`) | Adjusts analog cursor speed beyond the default console cap and persists across restarts. |
-| **Lupa / Magnifier** (`ON` / `OFF`) | Enables Right-Stick zoom & horizontal pan independently of the `SELECT` screen modes. When zoomed in, moving the cursor near any edge of the screen smoothly pans the camera so the entire `670 × 370` canvas stays reachable. |
+| **Lupa / Magnifier** (`ON` / `OFF`) | Enables Right-Stick zoom and horizontal pan independently of the `SELECT` screen modes. When zoomed in, moving the cursor near any edge of the screen smoothly pans the camera so the entire `670 × 370` canvas stays reachable. |
 
 ### Screen sizing modes (`SELECT`)
 
@@ -98,21 +104,22 @@ Press **SELECT** at any time to cycle through four display presets (persisted to
 3. **Near (100%)**: Aspect-preserving `960 × 530` view.
 4. **Zoom (Fullscreen)**: Edge-to-edge `960 × 544` output with zero black bars.
 
-### Legibility & localization
+### Legibility and localization
 
 - **Brazilian Portuguese (`PORTUGUÊS (BR)`)** is integrated natively in the Language tab.
 - In Latin languages, tiny `silver_small` / `silver_vsmall` fonts are automatically promoted to `silver_big` for sharper readability and full accented character support on the Vita's 5-inch screen.
+- Custom 1-bit **PS Vita controls diagram** replaces the original PS4 DualShock 4 diagram in the in-game manual (`START`).
 
 ## Port-specific adaptations
 
 | Area | Vita adaptation |
 | --- | --- |
-| **Audio** | 38 large embedded PCM WAV tracks transcoded to OGG Vorbis (160 kbps) and streamed directly from `AUDO` on a dedicated CPU core via OpenAL + `stb_vorbis` (`woh_data.pak`: ~330 MiB → `57.87 MiB`). |
-| **Textures & Palettes** | 41 `2048 × 2048` atlas pages pre-compressed to BC3 (DXT5) `.pvr` (`woh_tex.pak`: `164.02 MiB`) with a `144 MiB` VRAM LRU budget. Palette page `page_003` (all 74 1-bit/2-bit palettes) stays permanently pinned in lossless RGBA8888 for exact palette lookup. |
+| **Audio** | 38 large embedded PCM WAV tracks transcoded to OGG Vorbis (160 kbps) and streamed directly from `AUDO` on a dedicated CPU core via OpenAL and `stb_vorbis` (`woh_data.pak`: ~330 MiB → `57.87 MiB`). |
+| **Textures and Palettes** | 41 `2048 × 2048` atlas pages pre-compressed to BC3 (DXT5) `.pvr` (`woh_tex.pak`: `164.02 MiB`) with a `144 MiB` VRAM LRU budget. Palette page `page_003` (all 74 1-bit/2-bit palettes) stays permanently pinned in lossless RGBA8888 for exact palette lookup. |
 | **Shaders** | All 4 original shaders (`shd_pal_swapper`, `shd_composite`, `shd_composite_two`, `shd_dynadither`) natively reimplemented for VitaGL (GLES2 / Cg). |
 | **Native C Fast-Paths** | Hot per-frame GML scripts (`draw_wavy`, `draw_sprite_tiled_area`) accelerated natively in C inside `woh_native_builtins.c`. |
 | **Upstream Bugfixes** | Fixed `obj_cursortrail` invisible-instance leak (which previously accumulated 5,800+ instances and dragged FPS down to ~12 FPS) and fixed the end-screen `ConsolesCheckContinuePressed` input bleed-through that caused an immediate restart before showing the end screen. |
-| **Packaging** | Game data packed into two 64-byte-aligned BPAK v1 archives (`woh_data.pak` and `woh_tex.pak`) with custom LiveArea assets, loading screen, and Wolff's Room startup intro. |
+| **Packaging** | Game data packed into two 64-byte-aligned BPAK v1 archives (`woh_data.pak` and `woh_tex.pak`) with custom LiveArea assets, loading screen, PS Vita controls diagram, and Wolff's Room startup intro. |
 
 ## Installation
 
@@ -138,9 +145,9 @@ ux0:data/woh/woh.log
 | Tool / Technology | Role |
 | --- | --- |
 | **Butterscotch** | Native C GameMaker (WAD 17) runtime and VM adapted for PlayStation Vita |
-| **VitaGL & VitaSDK** | OpenGL ES 2.0 / Cg shader backend and ARM softfp cross-compilation toolchain |
-| **OpenAL & `stb_vorbis`** | Dedicated-thread OGG Vorbis streaming and SFX playback |
-| **Python & PowerShell** | Texture BC3 conversion, OGG audio transcoding, BPAK v1 packing, and Docker VPK builds |
+| **VitaGL and VitaSDK** | OpenGL ES 2.0 / Cg shader backend and ARM softfp cross-compilation toolchain |
+| **OpenAL and `stb_vorbis`** | Dedicated-thread OGG Vorbis streaming and SFX playback |
+| **Python and PowerShell** | Texture BC3 conversion, OGG audio transcoding, BPAK v1 packing, and Docker VPK builds |
 | **Physical PS Vita** | Hardware profiling, touch/stick validation, and crash-dump analysis |
 
 ### Building from source
@@ -162,6 +169,7 @@ WorldHorror-Vita/
 ├── README.md
 └── assets/
     ├── VitaScreen.png
+    ├── controls.png
     └── Prints/
         ├── Main Menu.png
         ├── Bem-vindo.png
@@ -179,7 +187,7 @@ WorldHorror-Vita/
 | Folder | Contents |
 | --- | --- |
 | `src/` | Vita runner entry point (`playable_main.c`), native GML overrides (`woh_native_builtins.c`), frame pacer, quad renderer, and `CMakeLists.txt` |
-| `assets/` | LiveArea artwork, CRT bezel overlay, loading screen assets, startup intro, and README screenshots |
+| `assets/` | LiveArea artwork, CRT bezel overlay, PS Vita controls diagram, loading screen assets, startup intro, and README screenshots |
 | `scripts/` | `build-woh-paks.py` (audio/texture/BPAK pipeline) and `build-woh-vpk.ps1` (Docker VitaSDK VPK builder) |
 | `mods/` | Integrated localization assets (Brazilian Portuguese) |
 | `artifacts/` | Compiled VPK outputs and release staging |
@@ -188,7 +196,7 @@ WorldHorror-Vita/
 ## Credits
 
 - **Original game**: Created by **panstasz (Paweł Koźmiński)** and published by **Ysbryd Games**. Please support the creator by purchasing the [official release on Steam](https://store.steampowered.com/app/913740/WORLD_OF_HORROR/) or consoles.
-- **PS Vita port**: [Wolff's Room](https://github.com/WolffsRoom) — runtime integration, shaders, VitaGL/OpenAL pipeline, native Vita settings & Lupa magnifier, CRT bezel, LiveArea assets, and hardware testing.
+- **PS Vita port**: [Wolff's Room](https://github.com/WolffsRoom) — runtime integration, shaders, VitaGL/OpenAL pipeline, native Vita settings and Lupa magnifier, CRT bezel, LiveArea assets, and hardware testing.
 - **Open-source ecosystem**: The **Butterscotch**, **VitaGL**, **VitaSDK**, **OpenAL**, and **PS Vita homebrew** communities for the tools, libraries, and documentation that make native ports possible.
 
 ## AI Notice
