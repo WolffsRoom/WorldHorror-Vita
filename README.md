@@ -3,8 +3,11 @@
 
 [**Wolff's Store**](https://wolffsroom.github.io/WolffsRoomSite/) · [**Releases**](https://github.com/WolffsRoom/WorldHorror-Vita/releases) · [**Report a bug**](https://github.com/WolffsRoom/WorldHorror-Vita/issues) · [**Original game on Steam**](https://store.steampowered.com/app/913740/WORLD_OF_HORROR/)
 
-# WORLD OF HORROR Vita
-*The Old Gods are reawakening. Now, on PlayStation Vita.* <br>
+<div align="center">
+  <a href="WoH-logo"><img src="https://github.com/user-attachments/assets/2c02496a-6f91-46ca-8d8e-866b61cedd6e" alt="WORLD OF HORROR on PlayStation Vita" width="400"></a>
+
+
+*SOMETHING TRULY EVIL KNOWS WHERE YOU LIVE* <br>
 *An unofficial native PlayStation Vita port by **Wolff's Room**.*
 
 <a href="https://github.com/WolffsRoom/WorldHorror-Vita/releases/latest"><img src="https://img.shields.io/github/v/release/WolffsRoom/WorldHorror-Vita?style=for-the-badge&color=brightgreen&logo=github" alt="Latest public release"></a>
@@ -14,6 +17,7 @@
 <img src="https://img.shields.io/badge/PLATFORM-PS%20VITA-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="Platform: PS Vita">
 <img src="https://img.shields.io/badge/RUNTIME-BUTTERSCOTCH%20%2B%20VITAGL-222222?style=for-the-badge" alt="Runtime: Butterscotch + VitaGL">
 <br>
+</div>
 </div>
 
 ---
