@@ -10,6 +10,8 @@
 *SOMETHING TRULY EVIL KNOWS WHERE YOU LIVE* <br>
 *An unofficial native PlayStation Vita port by **Wolff's Room**.*
 
+**v0.11 — Public Beta** · [Quick overview (Lite)](README-lite.md)
+
 <a href="https://github.com/WolffsRoom/WorldHorror-Vita/releases/latest"><img src="https://img.shields.io/github/v/release/WolffsRoom/WorldHorror-Vita?style=for-the-badge&color=brightgreen&logo=github" alt="Latest public release"></a>
 <a href="https://github.com/WolffsRoom/WorldHorror-Vita/releases"><img src="https://img.shields.io/github/downloads/WolffsRoom/WorldHorror-Vita/total?style=for-the-badge&color=blue&logo=github" alt="Downloads"></a>
 <a href="https://manuals.playstation.net/document/pb/psvita/index.html"><img src="https://img.shields.io/badge/PLATFORM-PS%20VITA-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="Platform: PS Vita"></a>
@@ -114,6 +116,10 @@ Press **SELECT** at any time to cycle through four display presets (persisted to
 | **Native C Fast-Paths** | Hot per-frame GML scripts (`draw_wavy`, `draw_sprite_tiled_area`) accelerated natively in C inside `woh_native_builtins.c`. |
 | **Upstream Bugfixes** | Fixed `obj_cursortrail` invisible-instance leak (which previously accumulated 5,800+ instances and dragged FPS down to ~12 FPS) and fixed the end-screen `ConsolesCheckContinuePressed` input bleed-through that caused an immediate restart before showing the end screen. |
 | **Packaging** | Game data packed into two 64-byte-aligned BPAK v1 archives (`woh_data.pak` and `woh_tex.pak`) with custom LiveArea assets, loading screen, PS Vita controls diagram, and Wolff's Room startup intro. |
+
+## Public Beta
+
+The v0.11 release is a public test build; bugs and stability issues may still occur. **Trophy support will be available in the final release of the port.**
 
 ## Installation
 
